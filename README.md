@@ -6,7 +6,7 @@ Live demo: https://activelab-489w.onrender.com (free hosting, the first load aft
 
 ![Learning curves on a phone](docs/mobile-chart.png)
 
-## What is in it
+## What it is
 
 - Pool-based active learning loop, NumPy only: logistic regression fitted by Newton steps (ridge-penalised, bias not penalised), labels bought five at a time from a starting set of 10 (5 per class).
 - Strategies: random; uncertainty (predicted probability closest to 50%); committee disagreement (variance across 5 bootstrap models).
@@ -47,7 +47,7 @@ What it shows in this setup:
 - One model and one batch size. Other models and cut-offs would change the picture.
 - Curves on screen average 12 random starts, so a single project would see more spread.
 
-## Run it
+## How to run it
 
 ```
 pip install -r requirements-dev.txt
